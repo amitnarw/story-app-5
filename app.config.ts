@@ -3,7 +3,7 @@ import type { ExpoConfig } from 'expo/config';
 const config: ExpoConfig = {
   name: 'Girlfriend Love: Pyar Ki Kahani',
   slug: 'girlfriend-love-pyar-ki-kahani',
-  version: '6.0',
+  version: '7.0',
   orientation: 'portrait',
   icon: './assets/images/icon.png',
   scheme: 'hindikahaniya5',
@@ -15,7 +15,7 @@ const config: ExpoConfig = {
     supportsTablet: true,
   },
   android: {
-    versionCode: 6,
+    versionCode: 7,
     adaptiveIcon: {
       backgroundColor: '#CAB8AA',
       foregroundImage: './assets/images/android-icon-foreground.png',
